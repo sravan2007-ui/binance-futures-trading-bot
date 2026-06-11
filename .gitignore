@@ -1,0 +1,15 @@
+# Python local files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
